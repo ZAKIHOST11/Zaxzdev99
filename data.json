@@ -1,0 +1,16 @@
+{
+  "app": {
+    "name": "ZAXZ INFINITY",
+    "version": "3.0.0"
+  },
+  "tokens": [
+    "8675766359:AAE55C7zQ4Q2ik2cAK6HBzErzR-IAbt2QyY",
+    "TOKEN_2",
+    "TOKEN_3",
+    "TOKEN_4",
+    "TOKEN_5"
+  ],
+  "status": {
+    "online": true
+  }
+}
